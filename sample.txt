@@ -1,0 +1,107 @@
+Registro de contactos y actividades — Sistema de Información Empresarial
+==========================================================================
+
+INFORME DE USUARIOS REGISTRADOS — Mayo 2025
+
+A continuación se presenta el listado de empleados con su información de contacto
+y datos de acceso al sistema corporativo.
+
+──────────────────────────────────────────────
+ÁREA DE TECNOLOGÍA
+──────────────────────────────────────────────
+
+Andrés Gómez Restrepo
+  Correo:     andres.gomez@empresa.com.co
+  Teléfono:   3201456789
+  Cédula:     1023456789
+  IP Equipo:  192.168.1.10
+  Placa:      TKD-847
+  Ingreso:    15/03/2024
+
+Laura Milena Ríos
+  Correo:     lrios@dev.empresa.co
+  Teléfono:   +57 3154987621
+  Cédula:     98765432
+  IP Equipo:  10.0.0.254
+  Placa:      ABC-12D
+  Ingreso:    2024-07-22
+
+Felipe Andrés Martínez Castro
+  Correo:     f.martinez@soporte.tech.co
+  Teléfono:   573209871234
+  Cédula:     1098234567
+  IP Equipo:  172.16.0.1
+  Placa:      QWE-456
+  Ingreso:    01/01/2025
+
+──────────────────────────────────────────────
+ÁREA ADMINISTRATIVA
+──────────────────────────────────────────────
+
+Sandra Lucía Herrera
+  Correo:     sherrera@admin.co
+  Teléfono:   3112345678
+  Cédula:     52489631
+  IP Equipo:  192.168.10.5
+  Placa:      ZZZ-99X
+  Ingreso:    30-11-2023
+
+Carlos Eduardo Pinto
+  Correo:     c.pinto.2025@correo.empresa.org
+  Teléfono:   +573008765432
+  Cédula:     79854123
+  IP Equipo:  10.10.10.10
+  Placa:      MNO-234
+  Ingreso:    2023-12-01
+
+──────────────────────────────────────────────
+RECURSOS EN LÍNEA Y REPOSITORIOS
+──────────────────────────────────────────────
+
+Portal principal:      https://www.empresa.com.co
+Documentación:         http://docs.empresa.co/manual/v2
+Repositorio código:    https://github.com/empresa-dev/proyecto-patrones
+API REST:              https://api.empresa.co/v1/usuarios
+Wiki interna:          http://wiki.interno.empresa.co/inicio
+Soporte técnico:       https://soporte.empresa.com/tickets/nuevo
+
+──────────────────────────────────────────────
+ACTIVIDAD RECIENTE DEL SISTEMA — LOG
+──────────────────────────────────────────────
+
+[2025-05-01] Usuario andres.gomez@empresa.com.co inició sesión desde 192.168.1.10
+[2025-05-02] Usuario lrios@dev.empresa.co actualizó perfil. Placa vehículo: ABC-12D
+[15/05/2025] Acceso remoto desde IP 203.0.113.42 — BLOQUEADO por política de seguridad
+[2025-05-10] Nuevo registro: f.martinez@soporte.tech.co — Cédula: 1098234567
+[20/05/2025] Backup completado. Servidor: 172.16.0.1 — Puerto: 8080
+
+──────────────────────────────────────────────
+COMUNICADOS INTERNOS
+──────────────────────────────────────────────
+
+Estimados colaboradores,
+
+Les informamos que a partir del 01/06/2025 el acceso al sistema requerirá
+autenticación de dos factores. Para configurarlo, visiten:
+https://seguridad.empresa.co/2fa/configuracion
+
+Para consultas pueden escribir a soporte@helpdesk.empresa.com o llamar al
+3001234567. También pueden contactar al área de sistemas en sistemas@empresa.co.
+
+Recuerden que las placas de vehículos autorizadas para el parqueadero deben
+estar registradas antes del 2025-05-31. Ejemplo de formatos válidos: TKD-847,
+ABC-12D, QWE-456.
+
+Atentamente,
+La Dirección
+
+──────────────────────────────────────────────
+DATOS CON ERRORES (para pruebas de rechazo)
+──────────────────────────────────────────────
+
+Correos inválidos:    usuario@@dominio.com  |  sin-arroba.com  |  @sinusuario.co
+Teléfonos inválidos:  123456789  |  9999999999  |  +1 3201234567
+Fechas inválidas:     32/13/2025  |  2025-15-40  |  abc/def/ghij
+IPs inválidas:        999.168.1.1  |  192.168.1  |  1.2.3.4.5
+Placas inválidas:     AB-123  |  ABCD-12  |  123-ABC
+Cédulas inválidas:    12345  |  12345678901
