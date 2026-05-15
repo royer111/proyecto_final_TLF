@@ -37,9 +37,11 @@ def main():
         sys.exit(1)
 
     print("Iniciando interfaz gráfica...")
+    import tkinter as tk
     from gui import PatternApp
-    app = PatternApp()
-    app.run()
+    root = tk.Tk()
+    app = PatternApp(root)
+    root.mainloop()
 
 
 if __name__ == "__main__":

@@ -17,7 +17,7 @@ from validators import (
     email_automaton, phone_automaton, date_ddmmyyyy,
     url_automaton, plate_automaton, cedula_automaton,
     ipv4_automaton, username_automaton,
-    validate_password, password_strength,
+    validate_password, password_strength, password_details,
 )
 
 
@@ -445,7 +445,8 @@ Servidores:
 
         # ── Contraseña ──
         if key == 'password':
-            valid, msg = validate_password(value)
+    # ✅ DESPUÉS
+            valid, msg = password_details(value)
             strength = password_strength(value)
             # Actualizar barra de fortaleza
             for i, bar in enumerate(self._pwd_bars):
