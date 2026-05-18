@@ -148,7 +148,8 @@ class PatternApp:
 
         self.txt_in = scrolledtext.ScrolledText(
             left, font=('Courier New', 10), wrap='word',
-            bg='white', relief='flat', bd=2)
+            bg='white', fg='black', relief='flat', bd=2,
+            insertbackground='black')
         self.txt_in.grid(row=1, column=0, sticky='nsew', padx=5, pady=5)
 
         # Selección de patrones
